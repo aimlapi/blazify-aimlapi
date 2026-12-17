@@ -576,6 +576,20 @@ val OpenRouterModelKey = stringPreferencesKey("openRouterModel")
 const val OpenRouterDefaultBaseUrl = "https://openrouter.ai/api/v1/chat/completions"
 const val OpenRouterDefaultModel = "google/gemini-2.5-flash-lite"
 
+// AI/ML API (https://aimlapi.com): OpenAI-compatible, key sent as Authorization: Bearer
+const val AimlApiProviderName = "AI/ML API"
+const val AimlApiBaseUrl = "https://api.aimlapi.com/v1/chat/completions"
+val AimlApiModels =
+    listOf(
+        "google/gemini-2.5-flash-lite",
+        "google/gemini-2.5-flash",
+        "openai/gpt-4o-mini",
+        "openai/gpt-4.1-mini",
+        "deepseek/deepseek-chat",
+        "anthropic/claude-haiku-4.5",
+        "openai/gpt-oss-120b",
+    )
+
 val TranslateModeKey = stringPreferencesKey("translateMode")
 val TranslateLanguageKey = stringPreferencesKey("translateLanguage")
 val DeeplApiKey = stringPreferencesKey("deeplApiKey")

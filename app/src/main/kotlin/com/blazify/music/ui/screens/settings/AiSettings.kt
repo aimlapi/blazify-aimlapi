@@ -47,6 +47,9 @@ import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.AiProviderKey
 import com.blazify.music.constants.AiSystemPromptKey
+import com.blazify.music.constants.AimlApiBaseUrl
+import com.blazify.music.constants.AimlApiModels
+import com.blazify.music.constants.AimlApiProviderName
 import com.blazify.music.constants.DEFAULT_AI_SYSTEM_PROMPT
 import com.blazify.music.constants.DeeplApiKey
 import com.blazify.music.constants.DeeplFormalityKey
@@ -78,6 +81,7 @@ fun AiSettings(navController: NavController) {
     val aiProviders =
         mapOf(
             "OpenRouter" to "https://openrouter.ai/api/v1/chat/completions",
+            AimlApiProviderName to AimlApiBaseUrl,
             "OpenAI" to "https://api.openai.com/v1/chat/completions",
             "Perplexity" to "https://api.perplexity.ai/chat/completions",
             "Claude" to "https://api.anthropic.com/v1/messages",
@@ -91,6 +95,7 @@ fun AiSettings(navController: NavController) {
     val providerHelpText =
         mapOf(
             "OpenRouter" to stringResource(R.string.ai_provider_openrouter_help),
+            AimlApiProviderName to stringResource(R.string.ai_provider_aimlapi_help),
             "OpenAI" to stringResource(R.string.ai_provider_openai_help),
             "Perplexity" to stringResource(R.string.ai_provider_perplexity_help),
             "Claude" to stringResource(R.string.ai_provider_claude_help),
@@ -115,6 +120,7 @@ fun AiSettings(navController: NavController) {
                     "openai/gpt-oss-120b",
                     "google/gemini-3-flash-preview",
                 ),
+            AimlApiProviderName to AimlApiModels,
             "OpenAI" to
                 listOf(
                     "gpt-4o-mini",

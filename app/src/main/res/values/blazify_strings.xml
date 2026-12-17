@@ -936,6 +936,7 @@
     <string name="ai_error_translation_failed">Translation failed</string>
     <string name="ai_provider_help">Get API keys</string>
     <string name="ai_provider_openrouter_help">Visit https://openrouter.ai for free and paid models</string>
+    <string name="ai_provider_aimlapi_help">Visit https://aimlapi.com/app/keys for an API key</string>
     <string name="ai_provider_openai_help">Visit https://platform.openai.com/api-keys</string>
     <string name="ai_provider_claude_help">Visit https://console.anthropic.com/settings/keys</string>
     <string name="ai_provider_gemini_help">Visit https://aistudio.google.com/apikey</string>
